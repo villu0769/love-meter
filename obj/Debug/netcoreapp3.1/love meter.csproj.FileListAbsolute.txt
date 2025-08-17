@@ -1,0 +1,17 @@
+E:\love meter\bin\Debug\netcoreapp3.1\love meter.exe
+E:\love meter\bin\Debug\netcoreapp3.1\love meter.deps.json
+E:\love meter\bin\Debug\netcoreapp3.1\love meter.runtimeconfig.json
+E:\love meter\bin\Debug\netcoreapp3.1\love meter.runtimeconfig.dev.json
+E:\love meter\bin\Debug\netcoreapp3.1\love meter.dll
+E:\love meter\bin\Debug\netcoreapp3.1\love meter.pdb
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.csproj.AssemblyReference.cache
+E:\love meter\obj\Debug\netcoreapp3.1\love_meter.Form1.resources
+E:\love meter\obj\Debug\netcoreapp3.1\love_meter.Properties.Resources.resources
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.csproj.GenerateResource.cache
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.GeneratedMSBuildEditorConfig.editorconfig
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.AssemblyInfoInputs.cache
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.AssemblyInfo.cs
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.csproj.CoreCompileInputs.cache
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.dll
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.pdb
+E:\love meter\obj\Debug\netcoreapp3.1\love meter.genruntimeconfig.cache
